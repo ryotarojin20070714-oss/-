@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DISCOVER YOUR FAVORITES | Cafe Stories</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    body { font-family: 'Noto Sans JP', sans-serif; }
+  </style>
+</head>
+<body class="bg-white text-[#1a1a1a] leading-relaxed">
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="sticky top-0 z-50 bg-white border-b border-[#e8e8e8]">
+    <div class="max-w-[960px] mx-auto px-6">
+      <div class="flex items-center justify-between h-[68px]">
+
+        <!-- 左：ロゴ + ナビ -->
+        <div class="flex items-center gap-8">
+          <a href="#">
+            <img src="../images/icon-main.png" alt="Cafe Stories" class="w-11 h-11 object-contain" />
+          </a>
+          <nav class="flex gap-7">
+            <a href="#" class="text-[13px] font-medium text-[#1a1a1a] hover:text-[#00704A] transition-colors pb-0.5">メニュー</a>
+            <a href="#" class="text-[13px] font-medium text-[#1a1a1a] hover:text-[#00704A] transition-colors pb-0.5 border-b-2 border-[#00704A]">サービス</a>
+            <a href="#" class="text-[13px] font-medium text-[#1a1a1a] hover:text-[#00704A] transition-colors pb-0.5">リワード</a>
+          </nav>
+        </div>
+
+        <!-- 右：アイコン群 + ロゴ -->
+        <div class="flex items-center gap-1">
+          <button aria-label="検索" class="flex items-center justify-center w-[38px] h-[38px] rounded hover:bg-[#f5f5f5] transition-colors border-none bg-transparent cursor-pointer">
+            <img src="../images/icon-search.png" alt="検索" class="w-[22px] h-[22px] object-contain" />
+          </button>
+          <button aria-label="店舗を探す" class="flex items-center justify-center w-[38px] h-[38px] rounded hover:bg-[#f5f5f5] transition-colors border-none bg-transparent cursor-pointer">
+            <img src="../images/icon-pin.png" alt="店舗" class="w-[22px] h-[22px] object-contain" />
+          </button>
+          <button aria-label="アカウント" class="flex items-center justify-center w-[38px] h-[38px] rounded hover:bg-[#f5f5f5] transition-colors border-none bg-transparent cursor-pointer">
+            <img src="../images/icon-user.png" alt="アカウント" class="w-[22px] h-[22px] object-contain" />
+          </button>
+          <button aria-label="カート" class="flex items-center justify-center w-[38px] h-[38px] rounded hover:bg-[#f5f5f5] transition-colors border-none bg-transparent cursor-pointer">
+            <img src="../images/icon-cart.png" alt="カート" class="w-[22px] h-[22px] object-contain" />
+          </button>
+
+          <div class="w-px h-8 bg-[#e0e0e0] mx-2.5 shrink-0"></div>
+
+          <a href="#">
+            <img src="../images/logo-stories.png" alt="Cafe Stories Japan" class="h-7 object-contain" />
+          </a>
+
+          <div class="w-px h-8 bg-[#e0e0e0] mx-2.5 shrink-0"></div>
+
+          <a href="#" class="ml-1.5">
+            <img src="../images/icon-reward.png" alt="Reward" class="w-8 h-auto object-contain" />
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== BREADCRUMB ==================== -->
+  <div class="bg-[#f7f5f2] border-b border-[#ece9e4] py-2">
+    <div class="max-w-[960px] mx-auto px-6">
+      <div class="flex items-center gap-1.5 text-[11px] text-[#888]">
+        <a href="#" class="text-[#888] hover:underline">Home</a>
+        <span class="text-[#bbb]">/</span>
+        <span class="text-[#555]">DISCOVER YOUR FAVORITES</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SUB-HEADER ==================== -->
+  <div class="sticky top-[68px] z-40 bg-white border-b border-[#e8e8e8]">
+    <div class="max-w-[960px] mx-auto px-6">
+      <div class="flex items-center justify-between h-11">
+        <span class="text-[11px] font-bold tracking-[0.08em] text-[#1a1a1a]">
+          DISCOVER YOUR FAVORITES
+        </span>
+        <a href="#" class="border border-[#1a1a1a] text-[10px] font-medium tracking-[0.06em] px-4 py-1.5 rounded-full hover:bg-[#1a1a1a] hover:text-white transition-colors">
+          My FAVORITES
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN ==================== -->
+  <main class="py-14 pb-20">
+    <div class="max-w-[680px] mx-auto px-6">
+
+      <!-- ページタイトル -->
+      <div class="text-center mb-12">
+        <div class="max-w-[520px] mx-auto mb-3.5">
+          <img src="../images/title-favorites.png" alt="DISCOVER YOUR FAVORITES" class="w-full h-auto" />
+        </div>
+        <p class="text-[13px] text-[#555] tracking-[0.04em]">お気に入りの一杯をさがそう</p>
+      </div>
+
+      <!-- 3カードエリア -->
+      <div class="flex border-t border-b border-[#ddd]">
+
+        <a href="#" class="flex-1 flex flex-col items-center px-4 pt-9 pb-7 border-r border-[#ddd] hover:opacity-70 transition-opacity">
+          <div class="h-[170px] flex items-end justify-center mb-[18px]">
+            <img src="../images/cup-green.png" alt="抹茶フラペチーノ" class="max-h-[170px] w-auto object-contain drop-shadow-[0_2px_8px_rgba(0,0,0,0.08)]" />
+          </div>
+          <div class="text-center">
+            <div class="flex items-center justify-center gap-0.5 text-[13px] font-bold text-[#1a1a1a] tracking-[0.02em]">
+              いまの気分
+              <span class="text-[14px] text-[#555] font-normal">›</span>
+            </div>
+            <div class="text-[11px] text-[#888] mt-1 tracking-[0.04em]">でさがす</div>
+          </div>
+        </a>
+
+        <a href="#" class="flex-1 flex flex-col items-center px-4 pt-9 pb-7 border-r border-[#ddd] hover:opacity-70 transition-opacity">
+          <div class="h-[170px] flex items-end justify-center mb-[18px]">
+            <img src="../images/cup-pink.png" alt="ストロベリードリンク" class="max-h-[170px] w-auto object-contain drop-shadow-[0_2px_8px_rgba(0,0,0,0.08)]" />
+          </div>
+          <div class="text-center">
+            <div class="flex items-center justify-center gap-0.5 text-[13px] font-bold text-[#1a1a1a] tracking-[0.02em]">
+              フレーバー
+              <span class="text-[14px] text-[#555] font-normal">›</span>
+            </div>
+            <div class="text-[11px] text-[#888] mt-1 tracking-[0.04em]">でさがす</div>
+          </div>
+        </a>
+
+        <a href="#" class="flex-1 flex flex-col items-center px-4 pt-9 pb-7 hover:opacity-70 transition-opacity">
+          <div class="h-[170px] flex items-end justify-center mb-[18px]">
+            <img src="../images/cup-yuzu.png" alt="ゆずドリンク" class="max-h-[170px] w-auto object-contain drop-shadow-[0_2px_8px_rgba(0,0,0,0.08)]" />
+          </div>
+          <div class="text-center">
+            <div class="flex items-center justify-center gap-0.5 text-[13px] font-bold text-[#1a1a1a] tracking-[0.02em]">
+              メニュー
+              <span class="text-[14px] text-[#555] font-normal">›</span>
+            </div>
+            <div class="text-[11px] text-[#888] mt-1 tracking-[0.04em]">でさがす</div>
+          </div>
+        </a>
+
+      </div>
+
+      <!-- 楽しみ方はこちら -->
+      <div class="text-right mt-3.5 mb-9">
+        <a href="#" class="inline-flex items-center gap-0.5 text-[11px] text-[#444] hover:text-[#00704A] transition-colors">
+          楽しみ方はこちら
+          <span class="text-[13px]">›</span>
+        </a>
+      </div>
+
+      <!-- My FAVORITES ボタン -->
+      <a href="#" class="block mb-3.5">
+        <img src="../images/btn-my-picks.png" alt="My FAVORITES" class="w-2/5 h-auto block mx-auto" />
+      </a>
+      <!-- カスタマイズカード -->
+      <div class="flex items-center gap-[18px] border border-[#ddd] rounded-[3px] px-[22px] py-[18px] mb-9">
+        <div class="flex gap-1.5 shrink-0">
+          <img src="../images/favorite-order.png" alt="" class="h-11 w-auto object-contain" />
+          <img src="../images/icon-order.png" alt="" class="h-11 w-auto object-contain" />
+        </div>
+        <p class="text-[12px] text-[#444] leading-[2]">
+          お好みのカスタマイズは、My FAVORITESに登録しておきましょう。<br />
+          オーダーのときにスムーズです。
+        </p>
+      </div>
+
+      <!-- How to リンク -->
+      <div class="flex border-t border-b border-[#e8e8e8]">
+        <a href="#" class="flex-1 flex items-center justify-center gap-1 py-[18px] px-3 text-[12px] text-[#444] hover:text-[#00704A] transition-colors border-r border-[#e8e8e8]">
+          How to オーダー
+          <span class="text-[13px] text-[#888]">›</span>
+        </a>
+        <a href="#" class="flex-1 flex items-center justify-center gap-1 py-[18px] px-3 text-[12px] text-[#444] hover:text-[#00704A] transition-colors">
+          How to カスタマイズ
+          <span class="text-[13px] text-[#888]">›</span>
+        </a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="border-t border-[#e0e0e0] bg-white pt-[52px]">
+    <div class="max-w-[960px] mx-auto px-6">
+
+      <!-- 3カラム リンク -->
+      <div class="grid grid-cols-3 gap-7 pb-12">
+
+        <div>
+          <h2 class="text-[13px] font-bold tracking-[0.06em] mb-[18px]">Company</h2>
+          <ul class="flex flex-col gap-2.5">
+            <li><a href="#" class="text-[12px] text-[#555] leading-[1.7] hover:text-[#00704A] transition-colors">会社案内</a></li>
+            <li><a href="#" class="text-[12px] text-[#555] leading-[1.7] hover:text-[#00704A] transition-colors">会社概要</a></li>
+            <li><a href="#" class="text-[12px] text-[#555] leading-[1.7] hover:text-[#00704A] transition-colors">沿革</a></li>
+            <li><a href="#" class="text-[12px] text-[#555] leading-[1.7] hover:text-[#00704A] transition-colors">Our Mission,<br>Promises and Values</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="text-[13px] font-bold tracking-[0.06em] mb-[18px]">Recruiting</h2>
+          <ul class="flex flex-col gap-2.5">
+            <li><a href="#" class="text-[12px] text-[#555] leading-[1.7] hover:text-[#00704A] transition-colors">採用TOP</a></li>
+            <li><a href="#" class="text-[12px] text-[#555] leading-[1.7] hover:text-[#00704A] transition-colors">スターバックスを知る</a></li>
+            <li><a href="#" class="text-[12px] text-[#555] leading-[1.7] hover:text-[#00704A] transition-colors">福利厚生／ベネフィット</a></li>
+            <li><a href="#" class="text-[12px] text-[#555] leading-[1.7] hover:text-[#00704A] transition-colors">パートナーストーリー</a></li>
+            <li><a href="#" class="text-[12px] text-[#555] leading-[1.7] hover:text-[#00704A] transition-colors">アルバイト採用</a></li>
+            <li><a href="#" class="text-[12px] text-[#555] leading-[1.7] hover:text-[#00704A] transition-colors">新卒採用</a></li>
+            <li><a href="#" class="text-[12px] text-[#555] leading-[1.7] hover:text-[#00704A] transition-colors">SC中途採用</a></li>
+            <li><a href="#" class="text-[12px] text-[#555] leading-[1.7] hover:text-[#00704A] transition-colors">店舗中途採用</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="text-[13px] font-bold tracking-[0.06em] mb-[18px]">Social Impact</h2>
+          <ul class="flex flex-col gap-2.5">
+            <li><a href="#" class="text-[12px] text-[#555] leading-[1.7] hover:text-[#00704A] transition-colors">Social Impact</a></li>
+            <li><a href="#" class="text-[12px] text-[#555] leading-[1.7] hover:text-[#00704A] transition-colors">People &amp; Community</a></li>
+            <li><a href="#" class="text-[12px] text-[#555] leading-[1.7] hover:text-[#00704A] transition-colors">Planet</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- フッター下部 -->
+      <div class="border-t border-[#e8e8e8] py-[18px] pb-6">
+        <div class="flex items-center justify-between flex-wrap gap-3.5">
+          <div class="flex items-center flex-wrap">
+            <a href="#" class="text-[11px] text-[#888] px-3 border-r border-[#ccc] leading-none hover:text-[#00704A] transition-colors">よくあるご質問・お問い合わせ</a>
+            <a href="#" class="text-[11px] text-[#888] px-3 border-r border-[#ccc] leading-none hover:text-[#00704A] transition-colors">使用条件</a>
+            <a href="#" class="text-[11px] text-[#888] px-3 border-r border-[#ccc] leading-none hover:text-[#00704A] transition-colors">ポリシー・約款・規約一覧</a>
+            <a href="#" class="text-[11px] text-[#888] px-3 leading-none hover:text-[#00704A] transition-colors">サイトマップ</a>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <a href="#" class="flex items-center justify-center w-8 h-8 rounded hover:opacity-70 transition-opacity">
+              <img src="../images/icon-x.png" alt="X (Twitter)" class="w-[22px] h-[22px] object-contain" />
+            </a>
+            <a href="#" class="flex items-center justify-center w-8 h-8 rounded hover:opacity-70 transition-opacity">
+              <img src="../images/icon-instagram.png" alt="Instagram" class="w-[22px] h-[22px] object-contain" />
+            </a>
+            <a href="#" class="flex items-center justify-center w-8 h-8 rounded hover:opacity-70 transition-opacity">
+              <img src="../images/icon-facebook.png" alt="Facebook" class="w-[22px] h-[22px] object-contain" />
+            </a>
+            <a href="#" class="flex items-center justify-center w-8 h-8 rounded hover:opacity-70 transition-opacity">
+              <img src="../images/icon-line.png" alt="LINE" class="w-[22px] h-[22px] object-contain" />
+            </a>
+          </div>
+        </div>
+        <p class="text-[10px] text-[#aaa] mt-2.5">
+          © 2025 Cafe Stories Coffee Company. All rights reserved.　※学習用ダミーサイト
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
